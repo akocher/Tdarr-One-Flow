@@ -9,24 +9,24 @@
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "4rPvbA-Ys",
       "position": {
         "x": 2467.4930024985206,
-        "y": -1336.7017814032133
-      },
-      "fpEnabled": true
+        "y": -1336.701781403213
+      }
     },
     {
       "name": "ℹ️ Fine tuning of the VAAPI command",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "HbjH2WF30",
       "position": {
         "x": 2482.2600927592557,
         "y": -909.5366124143754
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Input - Set Flow Variable fl_vaapi_main🎯",
@@ -37,24 +37,24 @@
         "variable": "fl_vaapi_main",
         "value": ""
       },
+      "fpEnabled": true,
       "id": "-KmecX3NJ",
       "position": {
         "x": 2628.8557192185203,
         "y": -819.7663604095353
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "ℹ️ Fine tuning of the AMF command",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "Horxr9wo9",
       "position": {
         "x": 2049.2600927592557,
         "y": -888.5366124143757
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Input - Set Flow Variable fl_vaapi_quality🎯",
@@ -65,36 +65,36 @@
         "variable": "fl_vaapi_quality",
         "value": "-compression_level 29"
       },
+      "fpEnabled": true,
       "id": "APub8Swts",
       "position": {
         "x": 2627.600402207049,
-        "y": -979.7754302520393
-      },
-      "fpEnabled": true
+        "y": -979.7754302520392
+      }
     },
     {
       "name": "Variables - Video Encoding Customize VAAPI ℹ️",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "c8MqCQSzP",
       "position": {
         "x": 2626.393967886982,
         "y": -1323.2171398452676
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "ℹ️ The Quality Setting AMF will use.\nScale:\nspeed\nbalanced\nquality",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "7E_h7dYmn",
       "position": {
         "x": 2043.493002498521,
-        "y": -1253.7017814032133
-      },
-      "fpEnabled": true
+        "y": -1253.701781403213
+      }
     },
     {
       "name": "Input - Set Flow Variable fl_amf_main🎯",
@@ -105,12 +105,12 @@
         "variable": "fl_amf_main",
         "value": "-usage transcoding"
       },
+      "fpEnabled": true,
       "id": "Kirdl5bVZ",
       "position": {
         "x": 2132.8557192185203,
         "y": -790.7663604095353
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Input - Set Flow Variable fl_amf_quality🎯",
@@ -121,36 +121,36 @@
         "variable": "fl_amf_quality",
         "value": "-quality quality"
       },
+      "fpEnabled": true,
       "id": "XDF-ZFaI8",
       "position": {
         "x": 2133.600402207049,
-        "y": -1107.7754302520393
-      },
-      "fpEnabled": true
+        "y": -1107.775430252039
+      }
     },
     {
       "name": "Variables - Video Encoding Customize AMF (AMD) ℹ️",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "CtlVjs1RR",
       "position": {
         "x": 2134.393967886982,
         "y": -1322.2171398452676
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "ℹ️ This is for cq encoding.  How often we query to check file size.  40 = 40 seconds",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "K8trD9DCB",
       "position": {
         "x": 51.971971197265475,
-        "y": -471.56935941760764
-      },
-      "fpEnabled": true
+        "y": -471.5693594176077
+      }
     },
     {
       "name": "Input - Set Flow Variable fl_cq_filesize_ratio_time 🎯",
@@ -161,24 +161,24 @@
         "variable": "fl_cq_filesize_ratio_time",
         "value": "40"
       },
+      "fpEnabled": true,
       "id": "XkbKW5wlt",
       "position": {
         "x": 351.0023753441212,
         "y": -355.8896272879622
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "ℹ️ This is for the fallback cq encoding method.  We use Check Live Filesize to ensure the output is smaller than the input file.  Set as a percentage.  Where 85 = 85%.  85% would mean that the output file must be smaller than 85% of the original input file size.\nIf it's not, then cq encoding stops.",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "bslv19W8q",
       "position": {
-        "x": -102.56643926843685,
+        "x": -102.56643926843684,
         "y": -699.556989237217
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Input - Set Flow Variable fl_cq_filesize_ratio🎯",
@@ -189,36 +189,36 @@
         "variable": "fl_cq_filesize_ratio",
         "value": "85"
       },
+      "fpEnabled": true,
       "id": "5o_ZX8OYi",
       "position": {
         "x": 350.263163755709,
-        "y": -465.76043166512284
-      },
-      "fpEnabled": true
+        "y": -465.7604316651229
+      }
     },
     {
       "name": "ℹ️ This is a place to add general ffmpeg flags that apply to all encoders",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "EJ7ugSUhO",
       "position": {
         "x": 55.779909308384504,
         "y": -662.5310001030746
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "ℹ️ Used to deinterlace .ts tv broadcasts.  Set to true or false",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "FacWVu3PY",
       "position": {
         "x": 54.53074085296748,
         "y": -769.1167867173225
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Input - Set Flow Variable fl_ffmpeg_main 🎯",
@@ -229,12 +229,12 @@
         "variable": "fl_ffmpeg_main",
         "value": "-max_muxing_queue_size 9999 -probesize 1000000 -analyzeduration 5000000"
       },
+      "fpEnabled": true,
       "id": "xg0Zl7npQ",
       "position": {
         "x": 350.6515120658205,
         "y": -560.8898811018267
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Input - Set Flow Variable do_deinterlace 🎯",
@@ -245,12 +245,12 @@
         "variable": "do_deinterlace",
         "value": "true"
       },
+      "fpEnabled": true,
       "id": "kIngctdNa",
       "position": {
         "x": 351.816077906248,
         "y": -667.7749862566877
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Sort & Tag - Set Flow Variable is_vid_other 🎯",
@@ -261,12 +261,12 @@
         "variable": "is_vid_other",
         "value": "true"
       },
+      "fpEnabled": true,
       "id": "BJc8ojEjU",
       "position": {
         "x": 998.0120261821264,
         "y": 1045.723191842916
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Sort & Tag - Set Flow Variable is_4K 🎯",
@@ -277,12 +277,12 @@
         "variable": "is_4K",
         "value": "true"
       },
+      "fpEnabled": true,
       "id": "vOLxp6jqn",
       "position": {
         "x": 849.2611946375436,
         "y": 1046.707057185266
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Sort & Tag - Set Flow Variable is_1440p🎯",
@@ -293,12 +293,12 @@
         "variable": "is_1440p",
         "value": "true"
       },
+      "fpEnabled": true,
       "id": "vZeLbiTu7",
       "position": {
         "x": 700.0184304217859,
         "y": 1046.3284392931453
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Sort & Tag - Set Flow Variable is_1080p🎯",
@@ -309,12 +309,12 @@
         "variable": "is_1080p",
         "value": "true"
       },
+      "fpEnabled": true,
       "id": "0mDiymjG6",
       "position": {
         "x": 549.905115642732,
         "y": 1045.949821401024
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Sort & Tag - Set Flow Variable is_720p🎯",
@@ -325,12 +325,12 @@
         "variable": "is_720p",
         "value": "true"
       },
+      "fpEnabled": true,
       "id": "VGXapbft5",
       "position": {
         "x": 400.1704187557991,
-        "y": 1046.8203719643197
-      },
-      "fpEnabled": true
+        "y": 1046.8203719643195
+      }
     },
     {
       "name": "Sort & Tag - Set Flow Variable is_576p 🎯",
@@ -341,12 +341,12 @@
         "variable": "is_576p",
         "value": "true"
       },
+      "fpEnabled": true,
       "id": "TvXXyca5m",
       "position": {
         "x": 249.18655341344908,
         "y": 1048.1828551987912
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Sort & Tag - Set Flow Variable is_480p 🎯",
@@ -357,36 +357,36 @@
         "variable": "is_480p",
         "value": "true"
       },
+      "fpEnabled": true,
       "id": "eZlcFyas1",
       "position": {
         "x": 98.20268807109892,
-        "y": 1049.5453384332623
-      },
-      "fpEnabled": true
+        "y": 1049.5453384332625
+      }
     },
     {
       "name": "Sort & Tag - Tag for Resolution ℹ️",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "gidO9thTZ",
       "position": {
         "x": 528.0018547049071,
         "y": 841.7632691051521
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "ℹ️ The Quality Setting CPU will use.  Scale:\nveryfast, faster, fast, medium, slow, slower, veryslow",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "8JScSknhL",
       "position": {
         "x": 1727.493002498521,
-        "y": -1258.7017814032133
-      },
-      "fpEnabled": true
+        "y": -1258.701781403213
+      }
     },
     {
       "name": "Input - Set Flow Variable fl_cpu_main🎯",
@@ -397,24 +397,24 @@
         "variable": "fl_cpu_main",
         "value": "\"lookahead=32\""
       },
+      "fpEnabled": true,
       "id": "CfQ5R76K8",
       "position": {
         "x": 1810.855719218521,
         "y": -802.7663604095354
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "ℹ️ Fine tuning of the CPU command",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "YnBm6uVAD",
       "position": {
-        "x": 1724.2600927592555,
+        "x": 1724.2600927592557,
         "y": -896.5366124143758
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Input - Set Flow Variable fl_cpu_quality🎯",
@@ -425,24 +425,24 @@
         "variable": "fl_cpu_quality",
         "value": "-preset medium"
       },
+      "fpEnabled": true,
       "id": "KtEhs8mRz",
       "position": {
-        "x": 1811.6004022070495,
-        "y": -1103.7754302520393
-      },
-      "fpEnabled": true
+        "x": 1811.6004022070497,
+        "y": -1103.775430252039
+      }
     },
     {
       "name": "Variables - Video Encoding Customize CPU libx265 ℹ️",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "9HN03eu7I",
       "position": {
         "x": 1811.3939678869824,
         "y": -1312.2171398452676
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Sort & Tag - Set Flow Variable is_hdr 🎯",
@@ -453,60 +453,60 @@
         "variable": "is_hdr",
         "value": "true"
       },
+      "fpEnabled": true,
       "id": "YF0BETBk-",
       "position": {
         "x": 857.8147119364919,
         "y": 694.8526412796199
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Sort & Tag - File is not HDR ℹ️",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "9SRtFxz_G",
       "position": {
         "x": 1031.6720129612404,
         "y": 695.1321565792827
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "ℹ️\n- Treat as Beta software, do not run this on your main library\n- Currently setup to be used with an Input and an Output Directory.\n- Works with HDR, but NOT DV.  Do not process DV and HDR+ with this, could cause playback errors.",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "EX_Y6GAzU",
       "position": {
         "x": 96.13404025806506,
         "y": -1976.9513539644645
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "ℹ️ Fine tuning of the QSV command",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "NChZbnXOV",
       "position": {
         "x": 1396.5544630677923,
         "y": -883.8569718570551
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "ℹ️ The Quality Setting QSV will use.  Scale:\nveryfast, faster, fast, medium, slow, slower, veryslow",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "80rjksgQ0",
       "position": {
         "x": 1407.4930024985213,
-        "y": -1257.7017814032133
-      },
-      "fpEnabled": true
+        "y": -1257.701781403213
+      }
     },
     {
       "name": "Input - Set Flow Variable fl_qsv_quality🎯",
@@ -517,12 +517,12 @@
         "variable": "fl_qsv_quality",
         "value": "-preset slower"
       },
+      "fpEnabled": true,
       "id": "tm4a907sb",
       "position": {
         "x": 1490.6941320916203,
         "y": -1117.1240751023777
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Input - Set Flow Variable fl_qsv_main🎯",
@@ -533,36 +533,36 @@
         "variable": "fl_qsv_main",
         "value": ""
       },
+      "fpEnabled": true,
       "id": "8yoAmALSV",
       "position": {
-        "x": 1490.8199996663877,
+        "x": 1490.8199996663875,
         "y": -797.9216749218797
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Variables - Video Encoding Customize QSV (intel) ℹ️",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "keUbLeDbW",
       "position": {
         "x": 1490.7349028979454,
         "y": -1304.981985292825
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "ℹ️ Fine tuning of the NVENC command",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "_bgbyE6TA",
       "position": {
         "x": 1066.2371816864404,
         "y": -882.4944886225836
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Input - Set Flow Variable fl_nvenc_main🎯",
@@ -573,24 +573,24 @@
         "variable": "fl_nvenc_main",
         "value": "-spatial-aq 1 -aq-strength 8"
       },
+      "fpEnabled": true,
       "id": "SGW3kM8y2",
       "position": {
         "x": 1160.7554686023896,
         "y": -799.7993533370853
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "ℹ️ The Quality Setting NVENC will use.  From a Scale of p1-p7, with p7 being the slowest and highest quality.",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "y0M5XrBWr",
       "position": {
         "x": 1061.505810977839,
         "y": -1063.9476236802984
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Input - Set Flow Variable fl_nvenc_quality 🎯",
@@ -601,12 +601,12 @@
         "variable": "fl_nvenc_quality",
         "value": "-preset p7"
       },
+      "fpEnabled": true,
       "id": "tQT-xnl9o",
       "position": {
-        "x": 1161.2474012735643,
+        "x": 1161.2474012735645,
         "y": -926.4078029071442
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Input - Set Flow Variable fl_nvenc_b-frames🎯",
@@ -617,72 +617,72 @@
         "variable": "fl_nvenc_b-frames",
         "value": "-bf 4"
       },
+      "fpEnabled": true,
       "id": "2hKuMEpT1",
       "position": {
         "x": 1161.820555126866,
         "y": -1109.918908969385
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "ℹ️ If you have 2000 series Nvidia and up, then enable b frames:\n-bf 4\n\nIf you have an older card, then disable the plugin",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "VL1ZiYrD3",
       "position": {
         "x": 1055.1563484677265,
         "y": -1260.9810131199188
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Variables - Video Encoding Customize NVENC ℹ️",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "jbCsqTGiy",
       "position": {
-        "x": 1161.5222565900879,
+        "x": 1161.522256590088,
         "y": -1301.0907744586984
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "ℹ️ Used to re-order streams by the provided criteria.",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "JDKkahsC_",
       "position": {
         "x": 659.1656637911804,
         "y": -1252.0831872447702
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Loading User Configurable Variables ℹ️",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "kNtI_XJKP",
       "position": {
         "x": 351.15642887965646,
         "y": -1320.569454905396
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Variables - Reorder Streams ℹ️",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "Rgv_qS5I1",
       "position": {
         "x": 752.2416258528026,
         "y": -1298.111218701188
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Input - Set Flow Variable fl_reorder_streams_type🎯",
@@ -693,12 +693,12 @@
         "variable": "fl_reorder_streams_type",
         "value": "video,audio,subtitle"
       },
+      "fpEnabled": true,
       "id": "zY3hnRibY",
       "position": {
         "x": 750.625890315089,
         "y": -779.7965233177173
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Input - Set Flow Variable fl_reorder_streams_codec🎯",
@@ -709,12 +709,12 @@
         "variable": "fl_reorder_streams_codec",
         "value": "truehd,dts,dca,pcm_s24le,pcm_s16le,flac,opus,eac3,ac3"
       },
+      "fpEnabled": true,
       "id": "-QJ_fm4Uu",
       "position": {
         "x": 750.5178920204631,
         "y": -870.0448323366583
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Input - Set Flow Variable fl_reorder_streams_lang🎯",
@@ -725,12 +725,12 @@
         "variable": "fl_reorder_streams_lang",
         "value": "eng,en,ger,deu,de,zho,zh,chi,spa,es"
       },
+      "fpEnabled": true,
       "id": "VLjGzKP-n",
       "position": {
         "x": 750.7177664476999,
         "y": -1048.1104788168575
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Input - Set Flow Variable fl_reorder_streams_channels 🎯",
@@ -741,12 +741,12 @@
         "variable": "fl_reorder_streams_channels",
         "value": "7.1,5.1,2,1"
       },
+      "fpEnabled": true,
       "id": "l7mPsczSU",
       "position": {
         "x": 750.3255412119738,
-        "y": -965.9333613278375
-      },
-      "fpEnabled": true
+        "y": -965.9333613278376
+      }
     },
     {
       "name": "Input - Set Flow Variable fl_reorder_streams_order 🎯",
@@ -757,60 +757,60 @@
         "variable": "fl_reorder_streams_order",
         "value": "codecs,channels,languages,streamTypes"
       },
+      "fpEnabled": true,
       "id": "HZMKeUC0S",
       "position": {
         "x": 751.7014234077964,
         "y": -1150.7070431042112
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "ℹ️ Used to check if the file duration is too long, indicating an error with the encode.\n100.5 = 100.5%",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "eXo53rilj",
       "position": {
         "x": 52.41102183425414,
         "y": -897.4663374139735
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "ℹ️ Used to check if the final file size is too large.  We generally don't want the files to end up larger.  Failure here could indicate encoding error or settings.\n100 = 100% = same file size as original\n105 = 105% = 5% larger than original",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "UWvkwUbL4",
       "position": {
         "x": 52.60945393456882,
         "y": -1220.3084315488072
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "ℹ️ Used to check if the file duration is too short, indicating a possible error with the flow.  The file must be at least 99.5% as the original.\n\n99.5 = 99.5%",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "Qs-649x3e",
       "position": {
         "x": 52.17899811106622,
         "y": -1037.900896068551
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "File Input - Custom User Config set! ✅",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "KIvOMF-YR",
       "position": {
         "x": 2627.2758776104365,
         "y": -501.33275243773926
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Input - Set Flow Variable fl_max_duration_limit 🎯",
@@ -821,12 +821,12 @@
         "variable": "fl_max_duration_limit",
         "value": "100.5"
       },
+      "fpEnabled": true,
       "id": "ne96A38Oq",
       "position": {
         "x": 351.4833860907445,
         "y": -773.1943185091492
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Input - Set Flow Variable fl_min_duration_limit 🎯",
@@ -837,36 +837,36 @@
         "variable": "fl_min_duration_limit",
         "value": "99.5"
       },
+      "fpEnabled": true,
       "id": "3sV69vJNq",
       "position": {
         "x": 351.4965651018699,
         "y": -893.061837075493
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "ℹ️ Used to check if the file size is too large or too small. I use it to find out if there is an error with the encode.\n5 = 5%",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "o0aNbXH7c",
       "position": {
         "x": 49.354022135763216,
         "y": -1340.4691502928565
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "ℹ️ ℹ️ ℹ️ ℹ️ USER CONFIGURABLE SECTION ℹ️ ℹ️ ℹ️ ℹ️\n\nHere are variables that are used later in the flow, so we have one central location to manage them, and you don't have to search the entire flow.",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "l1863lNOd",
       "position": {
         "x": 49.87839039429514,
         "y": -1531.477911139162
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Input - Set Flow Variable fl_max_size_limit 🎯",
@@ -877,60 +877,60 @@
         "variable": "fl_max_size_limit",
         "value": "103"
       },
+      "fpEnabled": true,
       "id": "J7dgGQ2DP",
       "position": {
         "x": 351.0759683161043,
         "y": -1027.2912417166372
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "ℹ️ Goal of this flow is to id and tag things for easier recall later on",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "IuJ64Bs3g",
       "position": {
         "x": 355.7488505554565,
         "y": -1753.1095855544154
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "ℹ️ We look for extensions that aren't processed well, or need extra processing.  Tagging them here helps recall later in the flow.",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "AcOsg6NGg",
       "position": {
-        "x": 383.10521561867716,
-        "y": 194.48607458363898
-      },
-      "fpEnabled": true
+        "x": 383.1052156186771,
+        "y": 194.48607458363895
+      }
     },
     {
       "name": "Sort & Tag - Sorted & Tagged Done! ✅",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "At2ZiLHCX",
       "position": {
         "x": 530.4644634123953,
         "y": 1205.7660453572903
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Sort & Tag - File is not ts ℹ️",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "cYqc7sNbD",
       "position": {
         "x": 881.7401981772964,
         "y": 527.1612792326722
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Sort & Tag - Set Flow Variable is_ts 🎯",
@@ -941,36 +941,36 @@
         "variable": "is_ts",
         "value": "true"
       },
+      "fpEnabled": true,
       "id": "rOUu3_Yzz",
       "position": {
         "x": 722.1767259286543,
         "y": 526.6267490918091
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Sort & Tag - Start 🚀",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "2kU0j98XT",
       "position": {
         "x": 554.5691572080907,
         "y": 129.50651133758484
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Sort & Tag - File is not avi ℹ️",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "3FJrHRaQD",
       "position": {
         "x": 792.3228209270461,
         "y": 361.1252830528393
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Sort & Tag - Check if ts 🔍",
@@ -980,12 +980,12 @@
       "inputsDB": {
         "extensions": "ts"
       },
+      "fpEnabled": true,
       "id": "CJJf39rHE",
       "position": {
         "x": 793.2090474237875,
         "y": 443.36955551747474
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Input File - Start 📁",
@@ -995,36 +995,36 @@
       "inputsDB": {
         "fileAccessChecks": "true"
       },
+      "fpEnabled": true,
       "id": "OO_HK73Ms",
       "position": {
         "x": 353.11717235971923,
-        "y": -1669.1325601419335
-      },
-      "fpEnabled": true
+        "y": -1669.1325601419337
+      }
     },
     {
       "name": "Input File - Fail Permissions or File Error 🚨🚨",
       "sourceRepo": "Community",
       "pluginName": "failFlow",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "rsJ4Znt-F",
       "position": {
         "x": 462.5002645278922,
         "y": -1622.1049066856633
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "File Input - File Found! ✅",
       "sourceRepo": "Community",
       "pluginName": "comment",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "EOKWqH2pd",
       "position": {
         "x": 351.78557574757224,
         "y": -1569.699598104572
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Sort & Tag - Check if avi 🔍",
@@ -1034,12 +1034,12 @@
       "inputsDB": {
         "extensions": "avi"
       },
+      "fpEnabled": true,
       "id": "GxxhjqFpX",
       "position": {
         "x": 655.8168041038375,
         "y": 289.97278449903416
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Sort & Tag - Set Flow Variable is_avi 🎯",
@@ -1050,24 +1050,24 @@
         "variable": "is_avi",
         "value": "true"
       },
+      "fpEnabled": true,
       "id": "4_jWs5Ktm",
       "position": {
         "x": 629.878424805901,
-        "y": 364.42097512492717
-      },
-      "fpEnabled": true
+        "y": 364.4209751249272
+      }
     },
     {
       "name": "Sort & Tag - Extensions that don't need tagging 🔍",
       "sourceRepo": "Community",
       "pluginName": "checkFileExtension",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "QVy9g0ntp",
       "position": {
         "x": 553.5592434578249,
         "y": 205.54818526041572
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Sort & Tag - Go To Flow 2 Prep & Clean ➡️",
@@ -1078,12 +1078,12 @@
         "flowId": "6FNPwZs6M",
         "pluginId": "d8balkJHB"
       },
+      "fpEnabled": true,
       "id": "kp1rLu37S",
       "position": {
         "x": 531.641844025337,
-        "y": 1301.6991158407575
-      },
-      "fpEnabled": true
+        "y": 1301.6991158407577
+      }
     },
     {
       "name": "Input - Set Flow Variable fl_min_size_limit🎯",
@@ -1094,36 +1094,36 @@
         "variable": "fl_min_size_limit",
         "value": "3"
       },
+      "fpEnabled": true,
       "id": "c4dzBz_bo",
       "position": {
         "x": 351.20016933454576,
         "y": -1206.1310272983274
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Sort & Tag - Check HDR Video 🔍",
       "sourceRepo": "Community",
       "pluginName": "checkHdr",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "OXKlLy2rZ",
       "position": {
-        "x": 934.3199473291859,
+        "x": 934.319947329186,
         "y": 611.0565470167764
-      },
-      "fpEnabled": true
+      }
     },
     {
       "name": "Check Video Resolution",
       "sourceRepo": "Community",
       "pluginName": "checkVideoResolution",
       "version": "1.0.0",
+      "fpEnabled": true,
       "id": "4k6WOJ84A",
       "position": {
         "x": 528.3690884598263,
-        "y": 944.8548812068027
-      },
-      "fpEnabled": true
+        "y": 944.8548812068028
+      }
     }
   ],
   "flowEdges": [
